@@ -1,6 +1,12 @@
 Welcome to the RainbowDashboard wiki!
 
 
+Download Latest Release
+-----------------------
+
+  * [Downloads](/kreativekorp/rainbowdash/wiki/Downloads)
+
+
 Rainbowduino Firmwares
 ----------------------
 
