@@ -1,5 +1,5 @@
-Using RainbowStudio to upload firmware to a Rainbowduino
---------------------------------------------------------
+Using [RainbowStudio](/kreativekorp/rainbowdash/wiki/RainbowStudio) to upload firmware to a Rainbowduino
+--------------------------------------------------------------------------------------------------------
 
   1. Press the **Upload** button (or select **Upload Firmware** from the **File** menu). The **Upload Firmware** window will open.
   2. Select your device from the **Device** menu. If your device does not appear, press the **Rescan** button (or select **Rescan Devices** from the **File** menu).
