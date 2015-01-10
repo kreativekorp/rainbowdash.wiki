@@ -8,5 +8,6 @@ useful when communicating with a Rainbowduino.
   * [clocktest](/kreativekorp/rainbowdash/wiki/clocktest): Used to determine the accuracy of the Rainbowduino's clock.
   * [rainbowd](/kreativekorp/rainbowdash/wiki/rainbowd): A background process that creates a named pipe and copies anything written to the pipe to the Rainbowduino's serial port.
   * [rainbowclock](/kreativekorp/rainbowdash/wiki/rainbowclock): A background process that updates the Rainbowduino's clock every hour.
+  * [rainbowwordclock](/kreativekorp/rainbowdash/wiki/rainbowwordclock): A background process that drives a word clock display on the Rainbowduino.
   * [rainbowmoodlight](/kreativekorp/rainbowdash/wiki/rainbowmoodlight): A background process that drives a constantly-changing display of random colors on the Rainbowduino.
   * [rainbowmarquee](/kreativekorp/rainbowdash/wiki/rainbowmarquee): A background process that drives a scrolling message display on the Rainbowduino.
