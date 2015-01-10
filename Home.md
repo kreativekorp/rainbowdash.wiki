@@ -39,6 +39,7 @@ Host-Side Programs
   * [clocktest](/kreativekorp/rainbowdash/wiki/clocktest)
   * [rainbowd](/kreativekorp/rainbowdash/wiki/rainbowd)
   * [rainbowclock](/kreativekorp/rainbowdash/wiki/rainbowclock)
+  * [rainbowwordclock](/kreativekorp/rainbowdash/wiki/rainbowwordclock)
   * [rainbowmoodlight](/kreativekorp/rainbowdash/wiki/rainbowmoodlight)
   * [rainbowmarquee](/kreativekorp/rainbowdash/wiki/rainbowmarquee)
   * [becho and aecho Escape Sequences](/kreativekorp/rainbowdash/wiki/Escape-Sequences)
